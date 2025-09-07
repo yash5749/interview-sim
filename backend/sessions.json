@@ -1,0 +1,35 @@
+{
+  "sess-1b370d7f": {
+    "session_id": "sess-1b370d7f",
+    "role": "Software Engineer",
+    "mode": "technical",
+    "domain": null,
+    "questions": [
+      {
+        "id": "se-tech-1",
+        "text": "Explain the difference between processes and threads. When would you use threads?"
+      }
+    ],
+    "answers": [
+      {
+        "question_id": "se-tech-1",
+        "answer_text": "Process\nA process is an instance of a program that is being executed.\nEach process has its own memory space (code, data, heap, stack).\nProcesses are independent of each other. One process crashing does not directly affect others.\nExample: Running Chrome, VS Code, and Spotify \u2014 each is a separate process.\nThread\nA thread is the smallest unit of execution within a process.\nThreads of the same process share the same memory space (heap, global variables) but have their own stack for local variables.\nThreads are lighter and more efficient than processes because they share resources.\nExample: Chrome has multiple tabs \u2014 each tab can run in a separate thread within the same process.\n",
+        "result": {
+          "clarity": 10,
+          "correctness": 10,
+          "completeness": 9,
+          "overall": 9,
+          "feedback": "Excellent job! Your explanation is clear and concise, covering the main differences between processes and threads.",
+          "improvements": "You could have mentioned when to use threads. For example, using threads can improve performance in multi-threaded applications where multiple tasks need to be executed concurrently within the same process.",
+          "resources": [
+            "https://www.geeksforgeeks.org/difference-between-processes-and-threads/",
+            "https://en.wikipedia.org/wiki/Thread_(computing)"
+          ],
+          "raw_llm": " {\n  \"clarity\": 10,\n  \"correctness\": 10,\n  \"completeness\": 9,\n  \"overall\": 9.7,\n  \"feedback\": \"Excellent job! Your explanation is clear and concise, covering the main differences between processes and threads.\",\n  \"improvements\": \"You could have mentioned when to use threads. For example, using threads can improve performance in multi-threaded applications where multiple tasks need to be executed concurrently within the same process.\",\n  \"resources\": [\"https://www.geeksforgeeks.org/difference-between-processes-and-threads/\", \"https://en.wikipedia.org/wiki/Thread_(computing)\"]\n}"
+        },
+        "ts": "2025-09-07 08:18:44.288136"
+      }
+    ],
+    "created_at": "2025-09-07 08:17:37.030239"
+  }
+}

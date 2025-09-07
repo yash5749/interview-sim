@@ -1,0 +1,52 @@
+{
+  "software_engineer": {
+    "technical": [
+      {
+        "id": "se-tech-1",
+        "text": "Explain the difference between processes and threads. When would you use threads?"
+      },
+      {
+        "id": "se-tech-2",
+        "text": "Write an algorithm to detect a cycle in a directed graph. Explain time & space complexity."
+      },
+      {
+        "id": "se-tech-3",
+        "text": "How do you design a rate limiter for an API? Discuss trade-offs."
+      }
+    ],
+    "behavioral": [
+      {
+        "id": "se-beh-1",
+        "text": "Tell me about a time you had a disagreement with a colleague. How did you resolve it? (STAR format)"
+      }
+    ]
+  },
+  "product_manager": {
+    "behavioral": [
+      {
+        "id": "pm-beh-1",
+        "text": "Describe a product decision you made that failed. What did you learn?"
+      }
+    ],
+    "technical": [
+      {
+        "id": "pm-tech-1",
+        "text": "How would you measure the success of a new recommendation feature?"
+      }
+    ]
+  },
+  "data_analyst": {
+    "technical": [
+      {
+        "id": "da-tech-1",
+        "text": "How would you deal with missing values in a dataset intended for a regression model?"
+      }
+    ],
+    "behavioral": [
+      {
+        "id": "da-beh-1",
+        "text": "Tell me about a time you used data to influence a non-technical stakeholder."
+      }
+    ]
+  }
+}

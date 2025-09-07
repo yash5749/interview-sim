@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+streamlit
+pandas
+transformers
+accelerate
+sentencepiece
+pytest
